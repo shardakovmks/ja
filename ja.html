@@ -1,0 +1,97 @@
+<html>
+    <head>
+        <title>Java</title>
+
+    </head>
+    <body>
+        <script language="JavaScript">
+            
+            function site()
+            {
+                window.open('https://tabacoff-24.ru/?ysclid=mhxhq60i2p210602735', '_blank');
+            }
+
+            function age()
+            {
+                num = prompt('Введите свой возраст:');
+                if (num >= 18){
+                    site()
+                }
+                else{
+                    alert("Вам нет 18-ти лет")
+                }
+            }
+
+            function tovar()
+            {
+                var result
+                item = prompt('Выберете товар из списка: сэндвич, пудинг, слойка, банан')
+                switch (item)
+                {
+                    case 'сэндвич':
+                        alert('100$')
+                        break
+                    case 'пудинг':
+                        alert('50$')
+                        break
+                    case 'слойка':
+                        alert('25$')
+                        break
+                    case 'банан':
+                        alert('10$')
+                        break
+                    default:
+                        alert('Товар не найден')
+                        break
+                }
+
+                return result;
+            }
+            
+            function wwhile()
+            {
+                let i = 0
+                while (i < 20){
+                    document.write('While');
+                    document.write("<br>"); 
+                    i = i + 1
+                }
+            }
+
+            function ddo_while()
+            {
+                let j = 0
+                do{
+                    document.write('Do while');
+                    document.write("<br>"); 
+                    j = j + 1
+                }while(j < 20);
+            }
+
+            function ffor()
+            {
+                for (let k = 0; k < 20; k++){
+                    document.write('For');
+                    document.write("<br>");
+                }
+            }
+
+        </script>
+
+        
+
+        <form>
+            <input type="button" value="Табак(+18)" onClick="age()">
+        </form>
+
+        <button onclick="tovar()">Узнать цену товара</button>
+
+        <br>
+        <br>
+
+        <button onclick="wwhile()">Вывести 20 строк с помощью while</button>
+        <button onclick="ddo_while()">Вывести 20 строк с помощью do while</button>
+        <button onclick="ffor()">Вывести 20 строк с помощью for</button>
+    </body>
+</html>
+
